@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <ApplicationDefinition Update="App.xaml">
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Update="DashboardPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Lecturer\TrackStatusPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Lecturer\SubmitClaimsPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Lecturer\UploadDocumentsPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Lecturer\ViewHistoryPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Login_Page.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Programme Coordinator\GenerateReportsPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Programme Coordinator\ReviewClaimPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Programme Coordinator\VerifyDocumentsPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Programme Manager\ApproveClaimsPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Programme Manager\AuditTrailPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Programme Manager\CheckStatisticsPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="Programme Manager\ExportReportsPage.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="SignUp Page.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="DashboardPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Lecturer\TrackStatusPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Lecturer\SubmitClaimsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Lecturer\UploadDocumentsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Lecturer\ViewHistoryPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Login_Page.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="MainWindow.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Programme Coordinator\GenerateReportsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Programme Coordinator\ReviewClaimPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Programme Coordinator\VerifyDocumentsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Programme Manager\ApproveClaimsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Programme Manager\AuditTrailPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Programme Manager\CheckStatisticsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="Programme Manager\ExportReportsPage.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Update="SignUp Page.xaml">
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+</Project>

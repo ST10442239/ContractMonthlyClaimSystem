@@ -1,0 +1,10 @@
+﻿<Window x:Class="ContractMonthlyClaimSystem.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:ContractMonthlyClaimSystem"
+        Title="CMCS" Height="600" Width="900">
+    <Grid>
+        <!-- Main frame for all pages -->
+        <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
+    </Grid>
+</Window>
